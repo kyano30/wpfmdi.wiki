@@ -3,8 +3,8 @@ not English, sorry.
 現在は単なるメモで悪いですが日本語です。  
 本来は Projects か Issues の内容ですが Wiki が簡単なので・・・  
 ### 最大化動作で動作不良と思われる部分
-* MdiChild を Maximized にした時に適切な高さにならない。
-MdiContainer_SizeChanged が Theme の Trigger で起こる。  
+* MdiChild を Maximized にした時に適切な高さにならない。  
+WindowStateValueChanged で適切な高さへ設定後に MdiContainer_SizeChanged が Theme Trigger のため起こる。  
 この時 Menu のサイズ分を考慮しないサイズにされるため高さが大きくなる。  
   > MdiContainer_SizeChanged 内で変更する高さを修正。  
 * WindowStatus を Maximized にセットした子を追加するとうまく動作しない。  
