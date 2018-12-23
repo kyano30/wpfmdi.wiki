@@ -1,5 +1,5 @@
 Welcome to the wpfmdi wiki!
-
+`
 現在は単なるメモ。悪いですが日本語です。
 本来は Projects か Issues に書き留める内容。
 
@@ -26,3 +26,4 @@ Welcome to the wpfmdi wiki!
 　・ActiveMdiChild が Maximized の状態で MdiChild を追加してもうまく動作しない。
 　　Loaded で WindowStatus を Maximized にするので上記状況になる。
 　　※上記動作が直ればこれも直る。
+`
