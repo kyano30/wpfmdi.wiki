@@ -14,7 +14,7 @@ MdiChild_Loaded
 MdiChild_GotFocus  
 という順序で動作するので色々予定外動作になる。  
   > Add 時に Normal に戻す事で下と同等動作に修正。よって下が直れば直るが無駄処理は多い・・・
-* Loaded で WindowStatus を Maximized に変更してもうまく動作しない。
+* Loaded で WindowStatus を Maximized に変更してもうまく動作しない。  
 OnApplyTemplate  
 MdiChild_Loaded  
 WindowStateValueChanged  
